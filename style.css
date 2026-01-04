@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #7a0019, #b11226, #d2042d);
+  color: #fff;
+}
+
+.main-title {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.sub-title {
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.intro {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.memories {
+  margin-bottom: 30px;
+}
+
+.memory-card {
+  background: #ffffff;
+  color: #333;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+  height: 100%;
+}
+
+.love-btn {
+  background: #ffffff;
+  color: #b11226;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.love-btn:hover {
+  background: #f5d7dc;
+}
+
+.secret-message {
+  display: none;
+  margin-top: 22px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
